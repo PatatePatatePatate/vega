@@ -1,0 +1,82 @@
+{
+  "browser": "159.0.8154.113",
+  "render": "canvas",
+  "deviceScaleFactor": 2,
+  "rows": [
+    {
+      "step": 0,
+      "showRed": true,
+      "rows": [
+        "red",
+        "blue"
+      ],
+      "pixel": [
+        255,
+        0,
+        0,
+        255
+      ],
+      "hit": "red",
+      "fills": [
+        "blue",
+        "red"
+      ]
+    },
+    {
+      "step": 1,
+      "showRed": false,
+      "rows": [
+        "blue"
+      ],
+      "pixel": [
+        255,
+        0,
+        0,
+        255
+      ],
+      "hit": "red",
+      "fills": [
+        "blue",
+        "red"
+      ]
+    },
+    {
+      "step": 2,
+      "showRed": true,
+      "rows": [
+        "blue",
+        "red"
+      ],
+      "pixel": [
+        255,
+        0,
+        0,
+        255
+      ],
+      "hit": "red",
+      "fills": [
+        "blue",
+        "red"
+      ]
+    },
+    {
+      "step": 3,
+      "showRed": false,
+      "rows": [
+        "blue"
+      ],
+      "pixel": [
+        255,
+        0,
+        0,
+        255
+      ],
+      "hit": "red",
+      "fills": [
+        "blue",
+        "red"
+      ]
+    }
+  ],
+  "errors": []
+}

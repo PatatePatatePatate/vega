@@ -1,0 +1,23 @@
+{
+  "$schema": "https://vega.github.io/schema/vega/v6.json",
+  "width": 80,
+  "height": 80,
+  "signals": [
+    {"name": "showRed", "value": true, "bind": {"input": "checkbox"}}
+  ],
+  "data": [{
+    "name": "squares",
+    "values": [{"color": "red", "z": 1}, {"color": "blue", "z": 0}],
+    "transform": [{"type": "filter", "expr": "showRed || datum.z === 0"}]
+  }],
+  "marks": [{
+    "type": "rect",
+    "from": {"data": "squares"},
+    "encode": {"update": {
+      "width": {"value": 80},
+      "height": {"value": 80},
+      "fill": {"field": "color"},
+      "zindex": {"field": "z"}
+    }}
+  }]
+}
